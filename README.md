@@ -1,140 +1,107 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Business Crew Sell">
+<img src="assets/report.svg" width="100%" alt="Business Crew Sell: find them, follow up, and close, without the chaos">
+
+<p>
+<img src="https://img.shields.io/badge/free-MIT-15803d?style=flat-square" alt="MIT">
+<img src="https://img.shields.io/badge/any-currency-6f675c?style=flat-square" alt="Any currency">
+<img src="https://img.shields.io/badge/API%20keys-none-6f675c?style=flat-square" alt="No API keys">
+<img src="https://github.com/Dhawansumit/business-crew-sell/actions/workflows/tests.yml/badge.svg" alt="tests">
 </p>
 
-<p align="center">
-  <a href="#-get-started"><img src="https://img.shields.io/badge/Install-in%2060%20seconds-16a34a?style=for-the-badge" alt="Install"></a>
-  <a href="#-see-it-work"><img src="https://img.shields.io/badge/See%20it-work-1f2330?style=for-the-badge" alt="See it work"></a>
-  <a href="#-meet-your-crew"><img src="https://img.shields.io/badge/Meet%20the-crew-1f2330?style=for-the-badge" alt="Meet the crew"></a>
-</p>
+## The short version
 
-<p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-16a34a" alt="MIT">
-  <img src="https://img.shields.io/badge/Claude-skills-0f9d8a" alt="Claude skills">
-  <img src="https://img.shields.io/badge/API%20keys-none-2f6fe4" alt="No API keys">
-  <img src="https://img.shields.io/badge/currency-any-6d4aff" alt="Any currency">
-  <img src="https://img.shields.io/badge/tests-Windows%20%7C%20Mac%20%7C%20Linux-22c55e" alt="Tested">
-</p>
+Eight Claude skills that find and close customers. They build a list of prospects from public sources, research each one, write short personal emails that pass an anti-spam check, keep every deal on a sales board, draft follow-ups that stop at the right time, answer objections honestly, and turn a call into a priced proposal and a contract draft the same day.
 
-<p align="center"><b>8 Claude skills that find and close customers: prospects from public sources, research and short honest pitches, a sales board with a forecast, follow-ups and win-backs that stop at the right time, proposals and contract drafts as PDFs, and approved case studies.</b></p>
+## How a sales week goes
 
-<br>
+<img src="assets/journey.svg" width="100%" alt="Monday find prospects and email them, every day follow up, as needed answer pushback, after a call send a proposal, on a yes a contract">
 
-## ✨ See it work
+| When | You ask Claude | Skill | You walk away with |
+|---|---|---|---|
+| Monday | *"Find me 20 clinics that fit"* | `/biz-leads` | prospects with the gap you can fix, on the board |
+| Monday | *"Brief me and write the first email"* | `/biz-pitch` | a one-page brief and a checked draft |
+| Every day | *"Who do I follow up with today?"* | `/biz-followup` | replies to answer, nudges drafted, who to stop |
+| As needed | *"They said it's too expensive"* | `/biz-objections` | an honest answer, or a clear stop |
+| After a call | *"Turn my notes into a proposal"* | `/biz-proposal` | a priced proposal as a PDF |
+| On a yes | *"Draft the contract"* | `/biz-contract` | a plain-English draft, not legal advice |
+| Month end | *"What will close this month?"* | `/biz-board` | commit, likely and best case |
 
-<p align="center"><img src="assets/demo.svg" width="100%" alt="Business Crew Sell at work"></p>
+## Numbers, not hype
 
-## 🚀 Get started
+The sales board is one file on your computer. A real day on it:
 
-<p align="center"><img src="assets/steps.svg" width="100%" alt="Install, set up once, ask, get results"></p>
+```
+$ biz.py due
+
+  THEY REPLIED, YOUR MOVE
+    lotus-spa                         they replied; answer them
+
+  FOLLOW UP NOW
+    city-vets              2026-12-13 follow-up 1 of 3
+```
+
+```
+$ biz.py forecast
+
+  commit       ₹12,00,000   (won + contracts out)
+  likely       ₹10,12,500   (each open deal weighted by its stage)
+  best case    ₹13,95,000   (every open deal closes)
+```
+
+Follow-ups go out on day 3, 7 and 14 after first contact and stop at the first reply, a booked call, a clear no,
+three nudges or 30 days. `biz.py ics` puts them in your calendar.
+
+## What's inside
+
+| Skill | What it does |
+|---|---|
+| `/biz-leads` | Prospects that fit your customer, from public business sources, with the gap you can fix. |
+| `/biz-pitch` | A one-page brief on the company and who decides, then a short personal cold email that passes the anti-spam check. |
+| `/biz-board` | Your sales board: every deal, stage and next step in one file, plus what will close this month. |
+| `/biz-followup` | Who replied, who is due, who to stop, and one respectful message to revive quiet deals later. |
+| `/biz-objections` | Honest answers to price, timing and trust objections, and knowing when to stop. |
+| `/biz-proposal` | A priced proposal from your call notes, the same day, as a PDF. |
+| `/biz-contract` | A plain-English services agreement draft, stamped not legal advice. |
+| `/biz-casestudy` | A before-and-after from a happy customer, used only after they approve the exact text. |
+
+## Install
+
+In Claude Code:
 
 ```
 /plugin marketplace add Dhawansumit/business-crew-sell
-```
-
-```
 /plugin install business-crew-sell@business-crew-sell
 ```
 
-Then type **`/biz`** once: what you sell, to whom, your price, currency and country. Then just ask:
+Then type `/biz` once and answer a few questions about what you sell. Every Business Crew skill reads that profile.
 
-> *"find 20 dental clinics in Pune whose booking page breaks on mobile"*
->
-> *"write a short cold email to the clinic owner"*
->
-> *"who do I follow up with today?"*
->
-> *"turn my call notes into a proposal PDF"*
+## The rules it follows
 
-## 🧑‍🤝‍🧑 Meet your crew
+1. Drafts only. You send every email, proposal and contract from your own account.
+2. No payments created for you. It writes prices and terms; you invoice.
+3. Honest numbers. No invented customers, results or market figures; estimates show their working.
+4. Simulations are labelled. A simulated buyer panel is a rehearsal, never proof.
+5. Cold email follows anti-spam basics: public business information, your real name and address, an easy opt-out.
+6. Raising money stays private and one to one. Contracts and term sheets are drafts, not legal advice.
 
-<p align="center"><img src="assets/crew.svg" width="100%" alt="The skills, grouped by job"></p>
+## Questions
 
-<details>
-<summary><b>What every skill does</b></summary>
+**Does it send the emails?** No. It drafts; you send from your own account.
 
-| | Skill | What it does |
-|---|---|---|
-| **Find** | `/biz-leads` | Prospects that fit your customer, from public business sources, with the gap you can fix. |
-| | `/biz-pitch` | A one-page brief on the company and who decides, then a short, personal cold email checked for spam and anti-spam basics. |
-| **Follow up** | `/biz-board` | Your sales board: every deal, stage and next step in one file, plus what will close this month. |
-| | `/biz-followup` | Who replied, who is due, who to stop, and one respectful message to revive quiet deals later. |
-| | `/biz-objections` | Honest answers to price, timing and trust objections, and knowing when to stop. |
-| **Close** | `/biz-proposal` | A priced proposal from your call notes, the same day, as a PDF. |
-| | `/biz-contract` | A plain-English services agreement draft, stamped not legal advice. |
-| **Grow** | `/biz-casestudy` | A before-and-after from a happy customer, used only after they approve the exact text. |
-| **Home** | `/biz` | Your profile, today's sales to-do list, and which skill to use next. |
+**Is cold email legal?** Rules differ by country. The crew uses public business information only, adds your name, address and an opt-out, and tells you to check your local rules.
 
-</details>
+**Can I import my deals?** Add them with `biz.py board add`; the board is a plain JSON file you own.
 
-## 💡 Why founders pick it
+## Part of Business Crew
 
-<table>
-<tr><td width="33%" valign="top"><h3>🎯 Quality leads</h3>Fewer, better prospects, each with a gap you can actually fix.</td><td width="33%" valign="top"><h3>✉️ Emails that get read</h3>Short, personal, and checked before you send them.</td><td width="33%" valign="top"><h3>📋 A CRM without the CRM</h3>Your sales board lives in one file on your computer.</td></tr>
-<tr><td width="33%" valign="top"><h3>⏰ Follow-ups that stop</h3>Three nudges or 30 days, then it stops by itself.</td><td width="33%" valign="top"><h3>📄 Proposals the same day</h3>Priced options and contract drafts as clean PDFs.</td><td width="33%" valign="top"><h3>🔒 Your data stays yours</h3>No logins, no API keys, nothing uploaded.</td></tr>
-</table>
-
-## 🛡️ Safe by design
-
-- **Drafts only.** Nothing is emailed, posted or sent without you. You send from your own account.
-- **No payments created for you.** The crew writes prices and terms; you create invoices or payment links yourself.
-- **Contracts are drafts**, stamped "not legal advice"; have a qualified lawyer review before signing.
-- **Cold emails follow anti-spam basics:** public business information only, your real name and address, an easy opt-out, no tricks. Every cold email passes a check before you see it. Local rules differ, so check yours.
-- **Raising money stays private.** Investor outreach is one to one, never a public offer of shares; rules differ by country, so talk to a lawyer before you take money. Term sheet help is maths and plain English, not legal advice.
-- **Simulations are labelled.** Simulated buyers and review panels are rehearsals, never proof. Only real buyers paying real money count.
-- **Honest numbers.** No invented customers, results or market figures. Estimates show their working.
-
-## 🤝 Better together
-
-Pair it with **[Business Crew Validate](https://github.com/Dhawansumit/business-crew-validate)** or **[Business Crew Fund](https://github.com/Dhawansumit/business-crew-fund)**, or install everything from the
-**[Business Crew hub](https://github.com/Dhawansumit/business-crew)**: one profile, shared by every skill.
-
-## 🖥️ Where it works
-
-| Where | Works? |
+| Pack | For |
 |---|---|
-| **Claude Code** in the terminal, the Claude desktop app (Code tab), VS Code or JetBrains, on **Windows, Mac or Linux** | ✅ Everything, including your profile and sales board |
-| **Claude Code on the web** (claude.ai/code) | ⚠️ Add the plugin from your claude.ai plugin settings; your profile and board are not kept on your computer |
-| **Claude chat** in the browser or desktop app (upload skills as a ZIP) | ⚠️ Advice and drafts work; your profile and board are not remembered between chats |
-| **Phone apps** | ❌ Not supported for setup |
+| [Hub](https://github.com/Dhawansumit/business-crew) | your profile, the guided path, the weekly review |
+| [Validate](https://github.com/Dhawansumit/business-crew-validate) | test the idea before you spend |
+| **Sell** | find, follow up, close |
+| [Fund](https://github.com/Dhawansumit/business-crew-fund) | raise when the numbers say so |
 
-## ❓ FAQ
+All four share one profile, one sales board and one toolkit (`skills/biz/bin/biz.py`, plain Python, nothing to install).
 
-<details>
-<summary><b>Does it send emails or charge customers?</b></summary>
+---
 
-No. It drafts emails, proposals and contracts and keeps your sales board. You send, invoice and sign yourself.
-</details>
-
-<details>
-<summary><b>Does it work outside the US? In my currency?</b></summary>
-
-Yes. Set your country and currency once (any currency; rupees are shown as 12,00,000). Drafts follow your language.
-</details>
-
-<details>
-<summary><b>Do I need a CRM or any accounts?</b></summary>
-
-No. The sales board is a simple file on your computer. No logins, no API keys.
-</details>
-
-<details>
-<summary><b>Is the market research real?</b></summary>
-
-Facts come from public sources and are cited. Anything estimated is labelled with the working shown. Simulated
-buyers are a rehearsal to sharpen the pitch, not evidence that people will pay.
-</details>
-
-## 🛠️ Under the hood
-
-The skills call `biz.py`, one toolkit on plain Python (no installs): numbers, pricing, the sales board, follow-ups,
-forecast, email and offer checks, PDFs and demo pages. `python3 skills/biz/bin/biz.py -h` lists it all, and
-`python3 -m unittest discover tests` runs the tests.
-
-## 📺 Tutorials
-
-Video walkthroughs are coming soon and will be linked here.
-
-<br>
-
-<p align="center"><sub>Business Crew gives drafts and analysis, not legal, tax or financial advice. MIT licensed. See <a href="LICENSE">LICENSE</a>.</sub></p>
+MIT licence, see [LICENSE](LICENSE) · Drafts and analysis, not legal, tax or financial advice.

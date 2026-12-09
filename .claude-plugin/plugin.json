@@ -1,7 +1,7 @@
 {
   "name": "business-crew-sell",
-  "description": "Eleven Claude skills plus the shared biz toolkit that find and close customers: prospect lists from public sources, pre-call research, short compliant cold emails, a sales board, follow-up rules with calendar export, honest objection answers, priced proposals and contract drafts as PDFs, a monthly forecast, win-backs and approved case studies.",
-  "version": "1.0.0",
+  "description": "Eight Claude skills plus the shared biz toolkit that find and close customers: prospect lists from public sources, pre-call research and short compliant cold emails, a sales board with a monthly forecast, follow-ups and win-backs with calendar export, honest objection answers, priced proposals and contract drafts as PDFs, and approved case studies.",
+  "version": "1.1.0",
   "author": {
     "name": "Business Crew",
     "url": "https://github.com/Dhawansumit"

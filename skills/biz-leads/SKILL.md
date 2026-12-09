@@ -92,7 +92,7 @@ LEADS ADDED
 batch       18 checked, 12 added (9 fit 3, 3 fit 2), 6 dropped (no visible gap)
 sources     business listings, company websites, regional dental association list
 best three  sharma-dental, smile-studio, bright-teeth
-next        biz-research on the best three, then biz-pitch
+next        biz-pitch: brief the best three, then write the first emails
 ```
 
 Ask: **"Shall I research the top three before you reach out?"** Log it:

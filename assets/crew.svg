@@ -12,37 +12,33 @@
 </defs>
 <rect x="18.0" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="18.0" y="62" fill="#16a34a">FIND</text>
-<text x="315.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">3</text>
+<text x="315.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">2</text>
 <rect class="card" x="18.0" y="80" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:0.0s" x="18.0" y="80" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="36.0" y="110">/biz-leads</text>
 <text class="d" x="36.0" y="132">prospects that fit</text>
 <rect class="card" x="18.0" y="164" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:0.6s" x="18.0" y="164" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="36.0" y="194">/biz-research</text>
-<text class="d" x="36.0" y="216">brief before the call</text>
-<rect class="card" x="18.0" y="248" width="297.5" height="70" rx="14"/>
-<rect class="shine" style="animation-delay:1.2s" x="18.0" y="248" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="36.0" y="278">/biz-pitch</text>
-<text class="d" x="36.0" y="300">short, compliant email</text>
+<text class="n" x="36.0" y="194">/biz-pitch</text>
+<text class="d" x="36.0" y="216">research + short email</text>
 <rect x="333.5" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="333.5" y="62" fill="#16a34a">FOLLOW UP</text>
 <text x="631.0" y="62" font-size="12" fill="var(--muted)" text-anchor="end">3</text>
 <rect class="card" x="333.5" y="80" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:1.3s" x="333.5" y="80" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="351.5" y="110">/biz-board</text>
-<text class="d" x="351.5" y="132">your sales board</text>
+<text class="d" x="351.5" y="132">deals + forecast</text>
 <rect class="card" x="333.5" y="164" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:1.9s" x="333.5" y="164" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="351.5" y="194">/biz-followup</text>
-<text class="d" x="351.5" y="216">who, when, what</text>
+<text class="d" x="351.5" y="216">nudges + win-backs</text>
 <rect class="card" x="333.5" y="248" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:2.5s" x="333.5" y="248" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="351.5" y="278">/biz-objections</text>
 <text class="d" x="351.5" y="300">honest answers</text>
 <rect x="649.0" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="649.0" y="62" fill="#16a34a">CLOSE</text>
-<text x="946.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">3</text>
+<text x="946.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">2</text>
 <rect class="card" x="649.0" y="80" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:2.6s" x="649.0" y="80" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="667.0" y="110">/biz-proposal</text>
@@ -51,19 +47,11 @@
 <rect class="shine" style="animation-delay:3.2s" x="649.0" y="164" width="4" height="70" rx="2" fill="url(#cg)"/>
 <text class="n" x="667.0" y="194">/biz-contract</text>
 <text class="d" x="667.0" y="216">plain-English draft</text>
-<rect class="card" x="649.0" y="248" width="297.5" height="70" rx="14"/>
-<rect class="shine" style="animation-delay:3.8s" x="649.0" y="248" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="667.0" y="278">/biz-forecast</text>
-<text class="d" x="667.0" y="300">what will close</text>
 <rect x="964.5" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="964.5" y="62" fill="#16a34a">GROW</text>
-<text x="1262.0" y="62" font-size="12" fill="var(--muted)" text-anchor="end">2</text>
+<text x="1262.0" y="62" font-size="12" fill="var(--muted)" text-anchor="end">1</text>
 <rect class="card" x="964.5" y="80" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:3.9s" x="964.5" y="80" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="982.5" y="110">/biz-winback</text>
-<text class="d" x="982.5" y="132">revive quiet deals</text>
-<rect class="card" x="964.5" y="164" width="297.5" height="70" rx="14"/>
-<rect class="shine" style="animation-delay:4.5s" x="964.5" y="164" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="982.5" y="194">/biz-casestudy</text>
-<text class="d" x="982.5" y="216">approved proof</text>
+<text class="n" x="982.5" y="110">/biz-casestudy</text>
+<text class="d" x="982.5" y="132">approved proof</text>
 </svg>

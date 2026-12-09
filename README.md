@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/tests-Windows%20%7C%20Mac%20%7C%20Linux-22c55e" alt="Tested">
 </p>
 
-<p align="center"><b>11 Claude skills that find and close customers: prospects from public sources, short honest pitches, a sales board, follow-ups that stop at the right time, proposals and contract drafts as PDFs, a forecast, win-backs and approved case studies.</b></p>
+<p align="center"><b>8 Claude skills that find and close customers: prospects from public sources, research and short honest pitches, a sales board with a forecast, follow-ups and win-backs that stop at the right time, proposals and contract drafts as PDFs, and approved case studies.</b></p>
 
 <br>
 
@@ -56,16 +56,13 @@ Then type **`/biz`** once: what you sell, to whom, your price, currency and coun
 | | Skill | What it does |
 |---|---|---|
 | **Find** | `/biz-leads` | Prospects that fit your customer, from public business sources, with the gap you can fix. |
-| | `/biz-research` | A one-page brief before every call: what they do, likely pains, who decides, what to ask. |
-| | `/biz-pitch` | A short, personal cold email to the right person, checked for spam and anti-spam basics. |
-| **Follow up** | `/biz-board` | Your sales board: every deal, stage, note and next step, in one file. |
-| | `/biz-followup` | Who replied, who is due, who to stop. Drafts you approve, dates in your calendar. |
+| | `/biz-pitch` | A one-page brief on the company and who decides, then a short, personal cold email checked for spam and anti-spam basics. |
+| **Follow up** | `/biz-board` | Your sales board: every deal, stage and next step in one file, plus what will close this month. |
+| | `/biz-followup` | Who replied, who is due, who to stop, and one respectful message to revive quiet deals later. |
 | | `/biz-objections` | Honest answers to price, timing and trust objections, and knowing when to stop. |
 | **Close** | `/biz-proposal` | A priced proposal from your call notes, the same day, as a PDF. |
 | | `/biz-contract` | A plain-English services agreement draft, stamped not legal advice. |
-| | `/biz-forecast` | What will close this month: won, commit, likely and best case. |
-| **Grow** | `/biz-winback` | One respectful message to revive deals that went quiet. |
-| | `/biz-casestudy` | A before-and-after from a happy customer, used only after they approve the exact text. |
+| **Grow** | `/biz-casestudy` | A before-and-after from a happy customer, used only after they approve the exact text. |
 | **Home** | `/biz` | Your profile, today's sales to-do list, and which skill to use next. |
 
 </details>
@@ -83,12 +80,13 @@ Then type **`/biz`** once: what you sell, to whom, your price, currency and coun
 - **No payments created for you.** The crew writes prices and terms; you create invoices or payment links yourself.
 - **Contracts are drafts**, stamped "not legal advice"; have a qualified lawyer review before signing.
 - **Cold emails follow anti-spam basics:** public business information only, your real name and address, an easy opt-out, no tricks. Every cold email passes a check before you see it. Local rules differ, so check yours.
+- **Raising money stays private.** Investor outreach is one to one, never a public offer of shares; rules differ by country, so talk to a lawyer before you take money. Term sheet help is maths and plain English, not legal advice.
 - **Simulations are labelled.** Simulated buyers and review panels are rehearsals, never proof. Only real buyers paying real money count.
 - **Honest numbers.** No invented customers, results or market figures. Estimates show their working.
 
 ## 🤝 Better together
 
-Pair it with **[Business Crew Validate](https://github.com/Dhawansumit/business-crew-validate)**, or install everything from the
+Pair it with **[Business Crew Validate](https://github.com/Dhawansumit/business-crew-validate)** or **[Business Crew Fund](https://github.com/Dhawansumit/business-crew-fund)**, or install everything from the
 **[Business Crew hub](https://github.com/Dhawansumit/business-crew)**: one profile, shared by every skill.
 
 ## 🖥️ Where it works

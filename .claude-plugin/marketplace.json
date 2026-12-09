@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "business-crew-sell",
+  "description": "Eleven Claude skills plus the shared biz toolkit that find a",
+  "owner": {
+    "name": "Business Crew",
+    "url": "https://github.com/Dhawansumit"
+  },
+  "plugins": [
+    {
+      "name": "business-crew-sell",
+      "description": "Eleven Claude skills plus the shared biz toolkit that find and close customers: prospect lists from public sources, pre-call research, short compliant cold emails, a sales board, follow-up rules with calendar export, honest objection answers, priced proposals and contract drafts as PDFs, a monthly forecast, win-backs and approved case studies.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Dhawansumit/business-crew-sell"
+    }
+  ]
+}

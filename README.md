@@ -65,7 +65,16 @@ three nudges or 30 days. `biz.py ics` puts them in your calendar.
 
 ## Install
 
-In Claude Code:
+**In the Claude desktop app**
+
+1. Copy this page's address: `https://github.com/Dhawansumit/business-crew-sell`
+2. In Claude, open **Plugins**, then **Add**, then **Add marketplace**
+3. Paste the address and click **Sync**
+4. Click **Install** next to *Business crew sell*.
+
+Typing `/plugin` into a normal chat does not work: use the Plugins screen, or Claude Code below.
+
+**In Claude Code** (the terminal, or the Code tab in the desktop app)
 
 ```
 /plugin marketplace add Dhawansumit/business-crew-sell
